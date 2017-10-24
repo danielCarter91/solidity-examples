@@ -87,7 +87,7 @@ var SolStlCommand = /** @class */ (function (_super) {
         return '';
     };
     SolStlCommand.prototype.subcommands = function () {
-        return ['perf', 'tests', 'interactive'];
+        return ['perf', 'tests', 'interactive', 'compile'];
     };
     SolStlCommand.prototype.arguments = function () {
         return [];
